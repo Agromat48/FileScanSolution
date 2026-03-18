@@ -1,0 +1,7 @@
+{
+  "patterns": [
+    { "name": "EICAR",         "value": "X5O!P%@AP" },
+    { "name": "TestVirus",     "value": "virus" },
+    { "name": "MalwareSample", "value": "malware" }
+  ]
+}
